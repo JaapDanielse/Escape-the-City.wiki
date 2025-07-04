@@ -17,7 +17,7 @@ Dit levert het volgende op als de kubus tot een vlak is gemaak en goed om ligt.
 
 Dit geeft aan wat de kralen betekenen.
 
-Ik snap het echt niet! Laat me de route zien!
+Ik snap het echt niet! Laat me de route zien! https://github.com/JaapDanielse/Escape-the-City/wiki/Kleuren-van-de-kubus-(oplossing-route)
 
 
 
