@@ -16,3 +16,8 @@ Dit levert het volgende op als de kubus tot een vlak is gemaak en goed om ligt.
 <img width="125" height="250" alt="Image" src="https://github.com/user-attachments/assets/f225abf6-000a-473c-9022-60e0afecf225" />
 
 Dit geeft aan wat de kralen betekenen.
+
+Ik snap het echt niet! Laat me de route zien!
+
+
+
