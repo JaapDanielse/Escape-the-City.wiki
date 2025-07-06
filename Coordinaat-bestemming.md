@@ -1,0 +1,1 @@
+De coordinaat brengt je naar de brug vanaf de singel over de buitengracht naar het vogeleiland.<br> 
