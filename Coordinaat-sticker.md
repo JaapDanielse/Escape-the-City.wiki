@@ -1,0 +1,1 @@
+Op de sticker staat: 679<br>
