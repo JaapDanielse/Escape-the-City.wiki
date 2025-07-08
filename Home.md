@@ -1,6 +1,6 @@
 # ESCAPE THE CITY<br>
-Een route door de oude stadskern van Deventer<br>
-Het is gemakkelijk de stad in te gaan, maar kom je er ook weer uit?<br>
+_Een route door de oude stadskern van Deventer<br>_
+_Het is gemakkelijk de stad in te gaan, maar kom je er ook weer uit?<br>_
 <br>
 Gemaakt voor Dorien Schaafsma.<br>
 Een geschenkje bij haar afscheid van Wolters Kluwer op 8 juli 2025<br>
