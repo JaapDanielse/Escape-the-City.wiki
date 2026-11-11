@@ -11,4 +11,4 @@ Het boek je met de puzzels:
 Spoiler-Kaart van de route: 
 [Escape the City - Map.pdf](https://github.com/user-attachments/files/21091017/Escape.the.City.-.Map.pdf)<br>
 <br>
-QR code generatie [qrbtf.com]https://qrbtf.com/en)<br>
+QR code generatie: [qrbtf.com](https://qrbtf.com/en)<br>
